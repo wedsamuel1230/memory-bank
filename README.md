@@ -50,5 +50,5 @@ keeps 10 entries with bodies, reruns are no-ops, invalid dates warn, and lessons
 
 ## Status
 
-Local extraction. Upstream PR to `wedsamuel1230/hook` is not open; the remote for this repo is
-not created yet.
+Published at https://github.com/wedsamuel1230/memory-bank (public). The `wedsamuel1230/hook` repo
+still carries the older copy; upstream sync is pending.
